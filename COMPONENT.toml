@@ -1,17 +1,17 @@
 [component]
-name = "cli-router"
+name = "SigmaOS-cli-router"
 tier = 2
-stability = "scaffold"
+stability = "beta"
 language = "rust"
 license = "GPL-3.0-or-later"
-description = "SigmaOS cli-router component"
+description = "Command-routing model: command registry, argv resolution with prefix matching, flag/positional parsing, conflict detection, help generation"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["cli-router", "command-registry", "argv-resolver", "cli-help"]
 depends_on = []
 
 [maturity]
-status = "Scaffold"
-test_evidence = "Compiles and passes AAA unit tests"
-next_milestone = "Hardware and runtime integration"
+status = "Beta"
+test_evidence = "19 tests green; CLI e2e verified (demo ok=true, resolve with mixed flag forms)"
+next_milestone = "shell completion, nested subcommands, config sources, serde Invocation"

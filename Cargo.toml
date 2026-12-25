@@ -1,18 +1,18 @@
 [package]
-name = "cli_router"
+name = "sigmaos-cli-router"
 version = "0.1.0"
 edition = "2021"
 rust-version = "1.75"
 authors = ["SigmaOS Contributors"]
-description = "SigmaOS component: cli-router"
-repository = "https://github.com/AaryanSinghChauhan09/cli-router"
+description = "Command-routing model: command registry, argv resolution with prefix matching, flag/positional parsing, conflict detection, help generation"
+repository = "https://github.com/AaryanSinghChauhan09/SigmaOS-cli-router"
 license = "GPL-3.0-or-later"
 keywords = ["sigmaos", "os", "systems"]
 categories = ["os"]
 publish = false
 
 [lib]
-name = "cli_router_lib"
+name = "sigmaos_cli_router_lib"
 path = "src/lib.rs"
 crate-type = ["rlib"]
 

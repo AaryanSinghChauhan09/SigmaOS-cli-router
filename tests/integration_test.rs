@@ -1,6 +1,6 @@
 //! Integration tests for cli-router.
 
-use cli_router_lib::{Component, ComponentLifecycle};
+use sigmaos_cli_router_lib::{Component, ComponentLifecycle};
 
 #[test]
 fn component_initialises_and_runs() {
