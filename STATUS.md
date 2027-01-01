@@ -23,3 +23,16 @@ Single mechanism-only module over the fleet `ComponentLifecycle` scaffold; no de
 ## 4. Honest limits & scope split
 
 Parsing/routing only — execution is the caller's job. Distinct from argument-parsing crates: this owns multi-command routing, prefix disambiguation, and help rendering as a reusable model.
+
+<!-- sigmaos-whats-next:begin -->
+
+## What's next
+
+- **Declared maturity:** `Beta`
+- **Next milestone:** shell completion, nested subcommands, config sources, serde Invocation
+- **Test evidence:** 19 tests green; CLI e2e verified (demo ok=true, resolve with mixed flag forms)
+- Declared next milestone: shell completion, nested subcommands, config sources, serde Invocation
+- Harden edge cases, extend differential tests against the reference behavior, and wire the component into the ISO image / dependent suites.
+- Agent entry points: `AGENTS.md` (rules), `STATUS.md` (current state + fleet connections), `COMPONENT.toml` (contract), `wiki/` (full docs).
+
+<!-- sigmaos-whats-next:end -->
