@@ -61,7 +61,7 @@ trap 'rm -rf "$STAGE"' EXIT
 mkdir -p "${STAGE}/DEBIAN" \
          "${STAGE}/usr/bin" \
          "${STAGE}/usr/share/doc/sigmaos-cli-router"
-install -m 755 "target/${TARGET_SUBDIR}${PROFILE}/sigmaos_cli_router" \
+install -m 755 "target/${TARGET_SUBDIR}${PROFILE}/sigmaos-cli-router" \
         "${STAGE}/usr/bin/sigmaos-cli-router"
 install -m 644 debian/copyright \
         "${STAGE}/usr/share/doc/sigmaos-cli-router/copyright"
