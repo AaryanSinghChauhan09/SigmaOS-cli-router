@@ -2,6 +2,7 @@
 
 - [Home](Home.md)
 - [CLI-ROUTER_Wiki](CLI-ROUTER_Wiki.md) — SigmaOS-cli-router Component Wiki
+- [Development-Plan](Development-Plan.md) — SigmaOS-cli-router — Development Plan
 - [Regression-matrix](Regression-matrix.md) — SigmaOS-cli-router — Regression Matrix
 - [SIGMAOS-CLI-ROUTER_Wiki](SIGMAOS-CLI-ROUTER_Wiki.md) — SigmaOS-SigmaOS-cli-router Component Wiki
 
