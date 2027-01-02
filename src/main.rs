@@ -1,3 +1,5 @@
+#![forbid(unsafe_code)]
+
 //! cli-router — command-routing model CLI.
 //!
 //! Commands:
